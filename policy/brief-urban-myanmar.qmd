@@ -1,13 +1,13 @@
 ---
 title: "Urban Myanmar"
-date: "2016-01-01"
+date: "2017-01-26"
 description: "IGC Policy Brief."
 ---
 
 <a class="back-link" href="../policy.html">← All policy work</a>
 
-IGC Policy Brief, 2016.
+An IGC policy brief on how the growth of Myanmar’s cities can bring firms, workers and suppliers closer together.
 
 ::: {.detail-actions}
-[Read on the IGC website →](https://www.theigc.org/publication/urban-myanmar/){.btn .btn-outline-primary .btn-sm}
+[Read the publication at the IGC →](https://www.theigc.org/publications/urban-myanmar){.btn .btn-outline-primary .btn-sm}
 :::

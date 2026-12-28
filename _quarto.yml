@@ -8,7 +8,9 @@ project:
   resources:
     - CNAME
     - robots.txt
-    # referenced only from a <source srcset>, which Quarto does not scan
+    - fonts/
+    - images/atlas.svg
+    # The mobile portrait is only referenced by srcset.
     - images/profile.webp
     - tim-dobermann-cv.pdf
     - papers/ai-ladder-of-development.pdf
@@ -18,15 +20,14 @@ canonical-url: true
 
 website:
   title: "Tim Dobermann"
-  description: "Economist working on energy, climate, structural transformation, and growth in developing economies."
+  description: "Tim Dobermann, Chief Economist at the International Growth Centre and Research Fellow at LSE. Research and policy work on economic development, energy, climate and AI."
   site-url: "https://www.timdobermann.com"
   favicon: images/favicon.svg
-  image: images/profile.jpg
+  image: /images/profile.jpg
   image-alt: "Tim Dobermann"
   search:
     location: navbar
     type: overlay
-  back-to-top-navigation: true
 
   open-graph:
     locale: en_GB
@@ -35,10 +36,15 @@ website:
     card-style: summary
 
   navbar:
+    title: false
+    logo: images/monogram.svg
+    logo-alt: "Tim Dobermann – Home"
     background: light
     pinned: true
     collapse-below: md
     right:
+      - text: "Home"
+        file: index.qmd
       - text: "Research"
         file: research.qmd
       - text: "Policy"
@@ -50,6 +56,7 @@ website:
 
   page-footer:
     left: "© 2026 Tim Dobermann"
+    center: "[Back to top ↑](#quarto-content)"
     right:
       - text: "Email"
         href: mailto:t.dobermann@lse.ac.uk
@@ -63,20 +70,11 @@ website:
 
 format:
   html:
-    theme:
-      light: flatly
+    theme: default
     css: styles.css
     toc: false
     anchor-sections: false
-    smooth-scroll: true
+    smooth-scroll: false
     link-external-icon: false
     link-external-newwindow: false
     page-layout: full
-    include-in-header:
-      - text: |
-          <link rel="preconnect" href="https://fonts.googleapis.com">
-          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-          <link rel="stylesheet" media="print" onload="this.media='all'"
-                href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
-          <noscript><link rel="stylesheet"
-                href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap"></noscript>

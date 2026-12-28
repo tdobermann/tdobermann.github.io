@@ -1,6 +1,6 @@
 ---
 title: "Page not found"
-pagetitle: "Page not found | Tim Dobermann"
+search: false
 description: "The requested page could not be found."
 toc: false
 ---

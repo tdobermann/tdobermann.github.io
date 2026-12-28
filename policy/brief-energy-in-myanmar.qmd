@@ -1,13 +1,13 @@
 ---
 title: "Energy in Myanmar"
-date: "2016-01-01"
+date: "2016-04-12"
 description: "IGC Policy Brief."
 ---
 
 <a class="back-link" href="../policy.html">← All policy work</a>
 
-IGC Policy Brief, 2016.
+An IGC policy brief on the relationship between energy use, industrialisation and rising incomes in Myanmar.
 
 ::: {.detail-actions}
-[Read on the IGC website →](https://www.theigc.org/publication/energy-in-myanmar/){.btn .btn-outline-primary .btn-sm}
+[Read the publication at the IGC →](https://www.theigc.org/publications/energy-myanmar){.btn .btn-outline-primary .btn-sm}
 :::

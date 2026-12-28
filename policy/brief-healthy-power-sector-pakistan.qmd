@@ -1,9 +1,10 @@
 ---
 title: "Building a Healthy Power Sector in Pakistan"
-date: "2020-01-01"
 description: "Government of Pakistan report, with F. Hayat, U. Naeem, M.K. Qaddus & M. Raza."
 ---
 
 <a class="back-link" href="../policy.html">← All policy work</a>
 
 *With [Faraz Hayat](https://farazhayat.com/), [Usman Naeem](https://usman-naeem.com/), M.K. Qaddus, M. Raza.* Government of Pakistan report, 2020.
+
+[Enquire about this report](mailto:t.dobermann@lse.ac.uk?subject=Building%20a%20Healthy%20Power%20Sector%20in%20Pakistan)

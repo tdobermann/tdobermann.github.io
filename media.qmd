@@ -1,58 +1,61 @@
 ---
 title: "Writing"
 description: "Selected public commentary and media appearances by economist Tim Dobermann."
-toc: false
+toc: true
+toc-location: body
+toc-title: "On this page"
+body-classes: publications
 ---
 
 ## Commentary
 
 ::: {.pubs}
-- [How can countries develop their economies in a changed world?](https://voxdev.org/topic/macroeconomics-growth/how-can-countries-develop-their-economies-changed-world){.pub-title}
-  [VoxDev, 2026]{.pub-meta}
-
-  With Francesco Caselli, revisiting how protectionism, automation, climate change, and state capacity alter the development strategies available to lower-income economies.
-
-- [Shocks that Settle: The Long Shadow of a Commodity Crisis](https://www.theigc.org/blogs/shocks-settle-long-shadow-commodity-crisis){.pub-title}
+- [Shocks that Settle: The Long Shadow of a Commodity Crisis](https://www.theigc.org/blogs/shocks-settle-long-shadow-commodity-crisis){.pub-title rel="external"}
   [International Growth Centre, 2026]{.pub-meta}
 
-  On why energy and fertiliser shocks in emerging economies don't pass through smoothly but accumulate, and why restoring the flow of critical inputs can matter more than trimming prices.
+  Why the effects of energy and fertiliser shortages can persist long after prices fall, and what governments can do to restore supplies.
 
-- [Blue Economics: Why the Ocean Matters for Development](https://www.theigc.org/blogs/blue-economics-why-ocean-matters-development){.pub-title}
+- [Blue Economics: Why the Ocean Matters for Development](https://www.theigc.org/blogs/blue-economics-why-ocean-matters-development){.pub-title rel="external"}
   [International Growth Centre, 2025]{.pub-meta}
 
-  On the ocean as the planet's largest property-rights failure, and how enforceable treaties, blue carbon pricing, and community-based resource rights could prevent the next ocean crisis.
+  With [Sugandha Srivastav](https://www.sugandhasrivastav.com/), on how fishing rights, international treaties and a price on carbon stored in coastal ecosystems could protect ocean resources.
 
-- [How to Navigate the Data Jungle in Emerging Economies](https://blogs.lse.ac.uk/businessreview/2025/06/12/how-to-navigate-the-data-jungle-in-emerging-economies/){.pub-title}
+- [How to Navigate the Data Jungle in Emerging Economies](https://blogs.lse.ac.uk/businessreview/2025/06/12/how-to-navigate-the-data-jungle-in-emerging-economies/){.pub-title rel="external"}
   [LSE Business Review, 2025]{.pub-meta}
 
   With Shahrukh Wani, on why governments in developing countries often don't lack data but struggle to use it, and what separates data reforms that take hold from those that don't.
 
-- [When Is More Competition the Answer for Economic Growth? (Part I)](https://www.linkedin.com/pulse/when-more-competition-answer-economic-growth-z7b0e){.pub-title}
+- [Unorthodox Policies for Unorthodox Times – From 2018 to 2025](https://www.theigc.org/blogs/ideas-matter/unorthodox-policies-unorthodox-times-2018-2025){.pub-title rel="external"}
+  [International Growth Centre, 2025]{.pub-meta}
+
+  Looking back at the risks we identified in 2018 and how they changed the case for investing in skills, productivity and institutions.
+
+- [When Is More Competition the Answer for Economic Growth? (Part I)](https://www.linkedin.com/pulse/when-more-competition-answer-economic-growth-z7b0e){.pub-title rel="external"}
   [Footnotes for Growth, 2025]{.pub-meta}
 
   On creative destruction and catch-up growth, and why selectively protecting firms from competition can make sense early in development but risks entrenching elites if held onto for too long.
 
-- [Technology Diffusion and International Investment in a Tense World](https://www.linkedin.com/pulse/technology-diffusion-international-investment-o77qe){.pub-title}
+- [Technology Diffusion and International Investment in a Tense World](https://www.linkedin.com/pulse/technology-diffusion-international-investment-o77qe){.pub-title rel="external"}
   [Footnotes for Growth, 2025]{.pub-meta}
 
-  On why trade and investment carry embodied ideas and technologies, not just goods, and what fraying trade relations could mean for the diffusion of innovation to emerging economies.
+  How trade and investment spread ideas and technology, and what happens to that exchange when trade relations fray.
 
-- [India's Opportunity for Sustainable Growth](https://www.theigc.org/blogs/climate-priorities-developing-countries/indias-opportunity-sustainable-growth){.pub-title}
+- [India's Opportunity for Sustainable Growth](https://www.theigc.org/blogs/climate-priorities-developing-countries/indias-opportunity-sustainable-growth){.pub-title rel="external"}
   [International Growth Centre, 2024]{.pub-meta}
 
   With Nikita Sharma, on how clean-energy and conservation innovations can loosen the historical trade-off between growth and environmental protection.
 
-- [How Investing in Human Capital Can Help Adapt to Climate Change](https://www.theigc.org/blogs/climate-priorities-developing-countries/how-investing-human-capital-can-help-adapt-climate){.pub-title}
+- [How Investing in Human Capital Can Help Adapt to Climate Change](https://www.theigc.org/blogs/climate-priorities-developing-countries/how-investing-human-capital-can-help-adapt-climate){.pub-title rel="external"}
   [IGC / LSE Business Review, 2023]{.pub-meta}
 
   Why education can make workers more mobile across sectors and locations, and therefore more resilient to climate damage.
 
-- [Eight Questions for Sustainable Growth](https://www.theigc.org/blogs/climate-priorities-developing-countries/eight-questions-sustainable-growth){.pub-title}
+- [Eight Questions for Sustainable Growth](https://www.theigc.org/blogs/climate-priorities-developing-countries/eight-questions-sustainable-growth){.pub-title rel="external"}
   [International Growth Centre, 2023]{.pub-meta}
 
   With Allegra Saggese, [Robin Burgess](https://www.robinburgess.com/), and Stefano Caria, on energy, firms, cities, social protection, climate finance, and the next research agenda.
 
-- [Transforming Myanmar's Energy Sector](https://eprints.lse.ac.uk/81709/1/Transforming%20Myanmar%E2%80%99s%20energy%20sector%20-%20IGC.pdf){.pub-title}
+- [Transforming Myanmar's Energy Sector](https://www.theigc.org/blogs/transforming-myanmars-energy-sector){.pub-title rel="external"}
   [International Growth Centre, 2016]{.pub-meta}
 
   On electricity access, generation choices, and the pricing reforms needed to finance a reliable power system.
@@ -61,21 +64,21 @@ toc: false
 ## Talks and interviews
 
 ::: {.pubs}
-- [How can countries develop their economies in a changed world?](https://voxdev.org/topic/macroeconomics-growth/how-can-countries-develop-their-economies-changed-world){.pub-title}
-  [Podcast · VoxDevTalk]{.pub-meta}
+- [How can countries develop their economies in a changed world?](https://voxdev.org/topic/macroeconomics-growth/how-can-countries-develop-their-economies-changed-world){.pub-title rel="external"}
+  [VoxDevTalk, 22 January 2025 · with Francesco Caselli]{.pub-meta}
 
-  The global environment for development has changed, so development policies should change too. This podcast looks back at predictions from 2018, and discusses what the current geopolitical situation means for future growth policy.
+  We revisit our predictions from 2018 and discuss how trade barriers, automation and climate change are reshaping the choices open to lower-income countries.
 
-- [Data for development](https://www.youtube.com/watch?v=dU5kS3rJ9MY&list=PLK4elntcUEy3OyJxh0f8DdgdYLP-SgU7e&index=19){.pub-title}
+- [Data for development](https://www.youtube.com/watch?v=dU5kS3rJ9MY&list=PLK4elntcUEy3OyJxh0f8DdgdYLP-SgU7e&index=19){.pub-title rel="external"}
   [Panel · LSE Festival]{.pub-meta}
 
-  Data plays a crucial role in designing effective development policies, yet its availability and use in low- and middle-income countries remain inconsistent. This panel explores the transformative role of data and AI in shaping global development initiatives.
+  A discussion of how policymakers in low- and middle-income countries can use data and AI, and what gets in the way.
 
-- [Interview: Tim Dobermann, IGC](https://www.youtube.com/watch?v=3J-CGiaAeIw){.pub-title}
+- [Interview: Tim Dobermann, IGC](https://www.youtube.com/watch?v=3J-CGiaAeIw){.pub-title rel="external"}
   [Video · YouTube]{.pub-meta}
 
   A conversation recorded around an IGC–World Bank workshop on research priorities for climate change.
 
-- [Tim Dobermann on VoxDev](https://voxdev.org/tim-dobermann){.pub-title}
+- [Tim Dobermann on VoxDev](https://voxdev.org/tim-dobermann){.pub-title rel="external"}
   [Contributor profile · VoxDev]{.pub-meta}
 :::

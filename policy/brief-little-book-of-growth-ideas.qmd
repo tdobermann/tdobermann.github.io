@@ -1,9 +1,13 @@
 ---
 title: "Little Book of Growth Ideas"
-date: "2020-01-01"
+date: "2020-07-15"
 description: "IGC. Contributing author."
 ---
 
 <a class="back-link" href="../policy.html">← All policy work</a>
 
-IGC, 2020. Contributing author.
+I contributed to this collection of ideas from the International Growth Centre on how economic growth can reduce poverty.
+
+::: {.detail-actions}
+[Read the publication at the IGC →](https://www.theigc.org/publications/little-book-growth-ideas){.btn .btn-outline-primary .btn-sm}
+:::
