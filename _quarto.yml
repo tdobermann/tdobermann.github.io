@@ -22,7 +22,6 @@ website:
   title: "Tim Dobermann"
   description: "Tim Dobermann, Chief Economist at the International Growth Centre and Research Fellow at LSE. Research and policy work on economic development, energy, climate and AI."
   site-url: "https://www.timdobermann.com"
-  favicon: images/favicon.svg
   image: /images/profile.jpg
   image-alt: "Tim Dobermann"
   search:
@@ -37,8 +36,6 @@ website:
 
   navbar:
     title: false
-    logo: images/monogram.svg
-    logo-alt: "Tim Dobermann – Home"
     background: light
     pinned: true
     collapse-below: md

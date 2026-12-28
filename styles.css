@@ -134,18 +134,6 @@ a:focus-visible, button:focus-visible, .navbar-toggler:focus-visible {
   background: var(--paper);
 }
 
-.navbar .navbar-brand-container {
-  max-width: none;
-  margin-inline: 0 !important;
-}
-
-.navbar .navbar-logo {
-  width: auto;
-  height: 2.15rem;
-  max-height: none;
-  padding: 0;
-}
-
 .navbar-nav {
   gap: clamp(1rem, 2.6vw, 2.35rem);
 }
@@ -377,20 +365,6 @@ body:has(.back-link[href$="policy.html"]) .navbar a[href$="policy.html"] {
 .more-link::after {
   font-size: 1.12rem;
   color: var(--copper);
-}
-
-.fieldwork {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2.5rem;
-  padding-top: 1.4rem;
-}
-
-.fieldwork strong {
-  display: block;
-  color: var(--navy);
-  font-size: 1.42rem;
-  margin-bottom: .25rem;
 }
 
 /* Let Quarto build the section links from the headings on long pages. */
@@ -698,20 +672,10 @@ footer.footer .nav-footer a:hover {
     padding-block: .5rem;
   }
 
-  #quarto-header .navbar-brand-container {
-    order: 0;
-    flex: 1;
-    justify-content: flex-start;
-  }
-
-  .navbar .navbar-logo {
-    height: 1.9rem;
-  }
-
   #quarto-header #quarto-search {
     order: 1;
     border: 0;
-    margin-left: 0;
+    margin-left: auto;
     padding-left: 0;
   }
 
@@ -741,11 +705,6 @@ footer.footer .nav-footer a:hover {
 
   .home-bio::before {
     margin-block: 1.2rem;
-  }
-
-  .fieldwork {
-    grid-template-columns: 1fr;
-    gap: .4rem;
   }
 
   section.level2 {

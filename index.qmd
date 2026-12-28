@@ -55,13 +55,3 @@ At the IGC, I lead a team of more than twenty economists and [advise governments
 - [Electricity, Agglomeration, and Industrialisation in Ghana](papers/electricity-agglomeration-ghana.qmd){.pub-title}
   [with [Ignacio Bañares Sanchez](https://ignaciobanares.com/) and [Niclas Moneke](https://niclasmoneke.com/)]{.pub-authors}
 :::
-
-## Research in practice
-
-[All policy work](policy.qmd){.more-link}
-
-::: {.fieldwork}
-**Ethiopia** The Ethiopian Electricity Utility plans to install 125,000 smart meters. We’re working with the utility on a [trial involving 1,583 firms](papers/smart-meters-ethiopia.qmd) to measure how the meters affect billing, outages and business performance.
-
-**Pakistan** Pakistan’s Planning Commission asked the IGC for a [strategy to raise productivity and grow exports](https://www.theigc.org/publications/framework-productivity-and-export-led-growth-pakistan). I contributed to the framework, which development partners have used to advise the government.
-:::
