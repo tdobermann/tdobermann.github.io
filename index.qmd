@@ -1,34 +1,46 @@
 ---
 title: "Tim Dobermann"
-pagetitle: "Tim Dobermann | Economist"
-description: "Research on AI, energy, climate, structural transformation, and growth in developing economies."
+body-classes: home
+description: "Tim Dobermann is Chief Economist at the International Growth Centre and a Research Fellow in the Department of Economics at the London School of Economics. He studies energy, climate change and AI in developing economies."
 aliases:
   - about.html
 ---
 
 ```{=html}
-<div class="home-intro">
 <picture class="home-photo">
-<source srcset="images/profile.webp" type="image/webp">
-<img src="images/profile.jpg" width="704" height="880" alt="Tim Dobermann" loading="eager" decoding="async" fetchpriority="high">
+  <source media="(max-width: 920px)" srcset="images/profile.webp" type="image/webp">
+  <img src="images/profile-source.jpg" width="800" height="834" alt="Tim Dobermann" fetchpriority="high">
 </picture>
 <div class="home-id">
-<h1>Tim Dobermann</h1>
-<p class="home-positions">Chief Economist, <a href="https://www.theigc.org/">International Growth Centre (IGC)</a><br>Research Fellow, Department of Economics, <a href="https://www.lse.ac.uk/">London School of Economics (LSE)</a></p>
-<p class="home-links"><a href="mailto:t.dobermann@lse.ac.uk">t.dobermann@lse.ac.uk</a> · <a href="tim-dobermann-cv.pdf">CV</a> · <a href="https://scholar.google.com/citations?user=QSNCu9UAAAAJ">Google Scholar</a> · <a href="https://www.theigc.org/people/tim-dobermann">IGC profile</a> · <a href="https://www.linkedin.com/in/timdobermann/">LinkedIn</a></p>
-</div>
+  <p>Chief Economist, <a href="https://www.theigc.org/">International Growth Centre (IGC)</a></p>
+  <p>Research Fellow, <a href="https://www.lse.ac.uk/economics">London School of Economics (LSE)</a></p>
 </div>
 ```
 
-I am an economist working on AI, development, and environmental economics. My research asks how energy systems, climate change, and new technologies like AI shape structural transformation, and how institutions can manage those transitions. I work with field experiments, administrative data, and quantitative models, mostly on projects in South Asia and sub-Saharan Africa, in partnership with the utilities, revenue authorities, and ministries that run the systems I study.
+::: {.home-bio}
+I study how energy, climate change and artificial intelligence shape economic development. My research combines field experiments, administrative data and economic models, mainly in South Asia and sub-Saharan Africa.
 
-At the IGC I lead the global research portfolio and a team of more than twenty economists, and I advise governments across Africa, MENA, and Asia on [policies for sustainable economic growth](policy.qmd). I hold a PhD in Economics from LSE.
+At the IGC, I lead a team of more than twenty economists and [advise governments](policy.qmd#government-engagement) across Africa, the Middle East and Asia. I hold a PhD in Economics from LSE.
+:::
+
+```{=html}
+<div class="home-links">
+  <a href="mailto:t.dobermann@lse.ac.uk"><i class="bi bi-envelope" aria-hidden="true"></i><span class="email-short">Email</span><span class="email-full">t.dobermann@lse.ac.uk</span></a>
+  <a href="https://scholar.google.com/citations?user=QSNCu9UAAAAJ"><i class="bi bi-mortarboard" aria-hidden="true"></i>Google Scholar</a>
+  <a href="https://www.theigc.org/people/tim-dobermann"><i class="bi bi-bank" aria-hidden="true"></i>IGC profile</a>
+  <a href="https://www.linkedin.com/in/timdobermann/"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a>
+</div>
+```
 
 ## Working papers
 
+[All research](research.qmd){.more-link}
+
 ::: {.pubs .pubs-compact}
 - [AI and the Ladder of Development](papers/ai-ladder-of-development.qmd){.pub-title}
+  [Can AI raise productivity today while making it harder for an economy to develop new capabilities?]{.pub-summary}
 - [Human Capital, Mobility, and the Unequal Effects of Climate Change](papers/human-capital-climate-mobility.qmd){.pub-title}
+  [In rural India, expanding access to schooling helped workers move out of farming as crop conditions worsened.]{.pub-summary}
 - [The Economic Costs of Lopsided Contracts: Evidence from Power Purchase Agreements in Pakistan](papers/economic-costs-lopsided-ppas-pakistan.qmd){.pub-title}
   [with [Faraz Hayat](https://farazhayat.com/) and [Sugandha Srivastav](https://www.sugandhasrivastav.com/)]{.pub-authors}
 - [Pushing on a String? Price and Enforcement Interventions in Pakistan's Power Sector](papers/pushing-on-a-string-pakistan.qmd){.pub-title}
@@ -43,5 +55,3 @@ At the IGC I lead the global research portfolio and a team of more than twenty e
 - [Electricity, Agglomeration, and Industrialisation in Ghana](papers/electricity-agglomeration-ghana.qmd){.pub-title}
   [with [Ignacio Bañares Sanchez](https://ignaciobanares.com/) and [Niclas Moneke](https://niclasmoneke.com/)]{.pub-authors}
 :::
-
-[Abstracts and ongoing field projects →](research.qmd){.more-link}

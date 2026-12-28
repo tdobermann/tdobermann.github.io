@@ -1,48 +1,51 @@
 ---
 title: "Policy"
 description: "Selected policy research and government engagement by Tim Dobermann."
-toc: false
+toc: true
+toc-location: body
+toc-title: "On this page"
+body-classes: publications
 ---
 
-I translate economic research into policies for long-run growth. My policy work is grounded in sustained collaboration with governments and researchers rather than one-off commentary.
+At the International Growth Centre, I lead our global research programme. I work with ministries, revenue authorities and utilities on decisions ranging from how to price electricity to how to help households adapt to climate change.
 
 ## Selected policy work
 
 ::: {.pubs}
-- [Making Cities Work for Business](https://www.theigc.org/publications/making-cities-work-business){.pub-title}
+- [Making Cities Work for Business](https://www.theigc.org/publications/making-cities-work-business){.pub-title rel="external"}
   [IGC policy toolkit, 2026 · with Victoria Delbridge, Muskan Jain, and Juliana Oliveira-Cunha]{.pub-meta}
 
-  How infrastructure, services, regulation, and labour-market access allow cities to become platforms for firm growth.
+  A guide for city governments on how transport, public services and regulation affect where firms invest and whom they can hire.
 
-- [Smart Meters for Firms in Ethiopia: Evidence from a Randomised Experiment](https://www.theigc.org/publications/smart-meters-firms-ethiopia-evidence-randomised-experiment){.pub-title}
+- [Smart Meters for Firms in Ethiopia: Evidence from a Randomised Experiment](https://www.theigc.org/publications/smart-meters-firms-ethiopia-evidence-randomised-experiment){.pub-title rel="external"}
   [IGC policy brief, 2026 · with Eyoual Tamrat Demeke, Aregawi Gebremariam, [Niclas Moneke](https://niclasmoneke.com/), [Sugandha Srivastav](https://www.sugandhasrivastav.com/), Ephrem Andargie Tadesse, and Tewodros Assefa Tesemma]{.pub-meta}
 
-  Baseline evidence and policy lessons from an ongoing trial with 1,583 firms and the Ethiopian Electricity Utility.
+  Before the [trial](papers/smart-meters-ethiopia.qmd), only a third of firms had heard of smart meters. The brief recommends explaining the technology to customers as the utility prepares to install 125,000 meters.
 
 - [Power Structures and Energy Reforms in Sub-Saharan Africa](policy/brief-power-structures-ssa.qmd){.pub-title}
   [IGC policy note, 2026]{.pub-meta}
 
-- [Climate and Environment: What We Know and What We Need to Know](https://doi.org/10.31389/lsepress.tlc.n){.pub-title}
+- [Climate and Environment: What We Know and What We Need to Know](https://doi.org/10.31389/lsepress.tlc.n){.pub-title rel="external"}
   [Chapter in *The London Consensus*, LSE Press, 2025 · with [Robin Burgess](https://www.robinburgess.com/)]{.pub-meta}
 
-  An evidence-led agenda for sustainable growth, climate resilience, innovation, and the research still needed by policymakers.
+  How governments can raise living standards while reducing environmental damage, and where policymakers still need evidence.
 
-- [Sustainable Pakistan: Addressing Climate-Driven Demands and Fiscal Challenges for Electricity](https://www.theigc.org/sites/default/files/2025-06/Dobermann%20et%20al%20Growth%20brief%20May%202025.pdf){.pub-title}
+- [Sustainable Pakistan: Addressing Climate-Driven Demands and Fiscal Challenges for Electricity](https://www.theigc.org/publications/sustainable-pakistan-energy-crisis){.pub-title rel="external"}
   [IGC growth brief, 2025 · with Sajid Faiz Malik, [Faraz Hayat](https://farazhayat.com/), and Zuhair Khan]{.pub-meta}
 
   Why affordability, fiscal sustainability, and renewable energy must be addressed together in Pakistan's power sector.
 
-- [A Framework for Productivity and Export-Led Growth in Pakistan](https://www.theigc.org/publications/framework-productivity-and-export-led-growth-pakistan){.pub-title}
+- [A Framework for Productivity and Export-Led Growth in Pakistan](https://www.theigc.org/publications/framework-productivity-and-export-led-growth-pakistan){.pub-title rel="external"}
   [Prepared at the request of Pakistan's Planning Commission, 2025 · contributing author]{.pub-meta}
 
-  A cross-sector strategy centred on productive jobs, competitiveness, tax and state-owned-enterprise reform, trade, cities, and skills.
+  The framework puts job creation at the centre of reforms to trade, taxation, skills and state-owned enterprises. Development partners have used it to advise the government.
 
-- [Transition-Critical Minerals](https://www.theigc.org/publications/transition-critical-minerals){.pub-title}
+- [Transition-Critical Minerals](https://www.theigc.org/publications/transition-critical-minerals){.pub-title rel="external"}
   [IGC policy note, 2025 · with Shahrukh Wani and Jonathan Leape]{.pub-meta}
 
   How mineral-rich countries can build domestic value, diversify supply chains, and manage the environmental costs of extraction.
 
-- [Innovation, Growth, and the Environment](https://www.theigc.org/news/innovation-growth-and-environment){.pub-title}
+- [Innovation, Growth, and the Environment](https://www.theigc.org/publications/innovation-growth-and-environment){.pub-title rel="external"}
   [IGC white paper, 2023 · with [Robin Burgess](https://www.robinburgess.com/), Stefano Caria, and Allegra Saggese]{.pub-meta}
 
   A research and policy framework for raising living standards while protecting the natural environment.
@@ -63,9 +66,9 @@ I translate economic research into policies for long-run growth. My policy work 
   [IGC brief, 2018]{.pub-meta}
 - [Developing Yangon's Periphery](policy/brief-developing-yangons-periphery.qmd){.pub-title}
   [IGC policy brief, 2017]{.pub-meta}
-- [Energy in Myanmar](policy/brief-energy-in-myanmar.qmd){.pub-title}
-  [IGC policy brief, 2016]{.pub-meta}
 - [Urban Myanmar](policy/brief-urban-myanmar.qmd){.pub-title}
+  [IGC policy brief, 2017]{.pub-meta}
+- [Energy in Myanmar](policy/brief-energy-in-myanmar.qmd){.pub-title}
   [IGC policy brief, 2016]{.pub-meta}
 :::
 
@@ -74,13 +77,13 @@ I translate economic research into policies for long-run growth. My policy work 
 ::: {.engagements}
 **Pakistan.** Advice to senior federal decision-makers on electricity tariffs, power purchase agreements, industrial competitiveness, tax proposals, and macroeconomic reform.
 
-**Ethiopia.** National energy policy, diffusion of solar, and utility reforms, including the evidence base for smart-meter deployment.
+**Ethiopia.** National energy policy and utility reform, including research on [rural solar markets](papers/solar-diffusion-ethiopia.qmd) and a [smart-meter trial with 1,583 firms](papers/smart-meters-ethiopia.qmd).
 
-**Ghana.** Electricity sector losses, outages, and industrial activity, and their effects on firm productivity and agglomeration.
+**Ghana.** Electricity sector losses and the effects of [power outages on businesses](papers/electricity-agglomeration-ghana.qmd).
 
 **Jordan.** Water and electricity tariff reforms.
 
-**India.** Policies for climate adaptation and structural transformation.
+**India.** How [education helps workers adapt to climate change](papers/human-capital-climate-mobility.qmd) by moving or changing occupations.
 
-**Myanmar.** Research and policy support on the National Electrification Plan, energy pricing, infrastructure constraints, and the development of Yangon.
+**Myanmar.** Research and policy support on the National Electrification Plan, energy pricing, infrastructure constraints, and the development of [Yangon’s periphery](policy/brief-developing-yangons-periphery.qmd).
 :::

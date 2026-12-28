@@ -1,7 +1,10 @@
 ---
 title: "Research"
 description: "Research by Tim Dobermann on AI, climate adaptation, energy markets, structural transformation, and public finance."
-toc: false
+toc: true
+toc-location: body
+toc-title: "On this page"
+body-classes: publications
 ---
 
 ## Working papers
@@ -9,23 +12,23 @@ toc: false
 ::: {.pubs}
 - [AI and the Ladder of Development](papers/ai-ladder-of-development.qmd){.pub-title}
 
-  Develops a small open-economy model in which frontier AI can raise current productivity yet slow capability accumulation by reallocating labour toward weak-learning local services.
+  In my model, AI raises productivity in sectors exposed to international trade. Higher wages can also draw workers into local services where knowledge spreads more slowly. That shift can slow the growth of the economy’s productive capabilities.
 
 - [Human Capital, Mobility, and the Unequal Effects of Climate Change](papers/human-capital-climate-mobility.qmd){.pub-title}
 
-  Examines how human capital creates mobility across sectors and locations as a channel for climate adaptation, combining a historical schooling expansion in India with a spatial model of structural change.
+  I use the expansion of schooling in India in the 1990s to study how education helps workers adapt to climate change. A spatial model explains why remote rural communities face greater losses and invest less in the skills needed to move or change jobs.
 
   [[IGC project](https://www.theigc.org/collections/structural-transformation-race-against-climate-change) · [Policy brief](https://www.theigc.org/publications/human-capital-mobility-and-climate-change-adaptation)]{.pub-links}
 
 - [The Economic Costs of Lopsided Contracts: Evidence from Power Purchase Agreements in Pakistan](papers/economic-costs-lopsided-ppas-pakistan.qmd){.pub-title}
   [with [Faraz Hayat](https://farazhayat.com/) and [Sugandha Srivastav](https://www.sugandhasrivastav.com/)]{.pub-authors}
 
-  Builds a new database on power purchase agreements to study how asymmetric information and regulatory capture shape electricity prices and productive misallocation.
+  We assemble a database of contracts between private generators and state utilities in Pakistan since the 1990s. We study how the terms of these deals affect electricity prices and the allocation of production across firms.
 
 - [Pushing on a String? Price and Enforcement Interventions in Pakistan's Power Sector](papers/pushing-on-a-string-pakistan.qmd){.pub-title}
   [with [Robin Burgess](https://www.robinburgess.com/), [Michael Greenstone](https://michaelgreenstone.com/), [Faraz Hayat](https://farazhayat.com/), and [Usman Naeem](https://usman-naeem.com/)]{.pub-authors}
 
-  Uses two randomised experiments with government to estimate how electricity payments and theft respond to price incentives and norm-based enforcement.
+  Two randomised experiments in Khyber Pakhtunkhwa test how electricity payments and theft respond to financial incentives and to messages delivered through local religious institutions.
 
   [[IGC project](https://www.theigc.org/collections/pushing-string-price-and-enforcement-interventions-reduce-theft-pakistans-power-sector)]{.pub-links}
 :::
@@ -36,14 +39,14 @@ toc: false
 - [Deciphering the Miracle on the Han: How South Korea Escaped Poverty and Transformed its Economy](papers/miracle-on-the-han.qmd){.pub-title}
   [with [Oriana Bandiera](https://orianabandiera.github.io/), [Ignacio Bañares Sanchez](https://ignaciobanares.com/), [Robin Burgess](https://www.robinburgess.com/), [Jay Euijung Lee](https://www.jayeuijunglee.com/), Jeongkyung Won, and Hyunjoo Yang]{.pub-authors}
 
-  Uses newly digitised historical microdata to study the roles of industrial policy, rural development, and infrastructure in South Korea's rapid transformation.
+  We are digitising historical records to trace how industrial policy, rural development and infrastructure changed where people worked and what they produced in South Korea.
 
   [[IGC project](https://www.theigc.org/collections/deciphering-miracle-han-how-south-korea-escaped-poverty-and-transformed-its-economy)]{.pub-links}
 
 - [Electricity, Agglomeration, and Industrialisation in Ghana](papers/electricity-agglomeration-ghana.qmd){.pub-title}
   [with [Ignacio Bañares Sanchez](https://ignaciobanares.com/) and [Niclas Moneke](https://niclasmoneke.com/)]{.pub-authors}
 
-  Estimates how the allocation of electricity outages affects firm productivity, entry, and industrial agglomeration across space.
+  We match engineering records of power outages to a census of firms in Ghana. We ask how the distribution of outages affects productivity, where firms locate and where new businesses open.
 
   [[IGC project](https://www.theigc.org/collections/electricity-supply-and-firm-agglomeration-ghana)]{.pub-links}
 :::

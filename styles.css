@@ -1,84 +1,101 @@
-/* Fonts are loaded from the document head (see _quarto.yml) so they do not block render. */
-
-:root {
-  --paper: #f8f7f3;
-  --ink: #1b1d20;
-  --ink-soft: #4f555c;
-  --ink-faint: #666c73;
-  --navy: #173f67;
-  --navy-dark: #102e4b;
-  --line: #d8d9d5;
-  --copper: #8a5c38;
-  --serif: 'EB Garamond', Garamond, 'Cormorant Garamond', Georgia, serif;
-  --page: 47rem;
-  --gutter: 1.5rem;
+/* EB Garamond (Fontsource, Latin variable fonts), licensed under fonts/OFL.txt. */
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/eb-garamond-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
 }
 
-/* Base */
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/eb-garamond-latin-wght-italic.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
 
+:root {
+  --paper: #fbfaf6;
+  --ink: #253441;
+  --soft: #505d68;
+  --navy: #132f49;
+  --link: #214f72;
+  --copper: #945328;
+  --accent: #bb8553;
+  --line: #d6d7d2;
+  --serif: "EB Garamond", Garamond, Georgia, serif;
+  --sans: "Helvetica Neue", Arial, sans-serif;
+  --page: 62rem;
+  --gutter: clamp(1.2rem, 6vw, 4rem);
+}
+
+/* Reserve space for the pinned header once, including on deep links. */
 html {
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 6rem;
+}
+
+#quarto-content section:target::before {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
-  margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--serif);
-  font-size: 1.15rem;
-  line-height: 1.5;
+  font: 1.2rem/1.5 var(--serif);
   -webkit-font-smoothing: antialiased;
 }
 
-/* One column width, applied identically to the navbar, the page body and the
-   footer, so the brand, the page title and the footer all share a left edge.
-   Quarto's own CSS grid is switched off here: its body column is a different
-   width from the navbar container, which knocked the two out of alignment. */
+/* Share the same margins across the fixed navigation, main column and footer. */
 #quarto-content {
   display: block;
-  min-height: calc(100vh - 12rem);
+  overflow-x: clip;
+  min-height: calc(100vh - 13rem);
 }
 
-main.content {
+main.content,
+.navbar > .navbar-container,
+footer.footer .nav-footer {
   box-sizing: border-box;
-  grid-column: unset;
-  max-width: var(--page);
+  width: min(var(--page), 100% - 2 * var(--gutter));
   margin-inline: auto;
-  padding: 2.5rem var(--gutter) 0;
+  padding-inline: 0;
 }
 
-h1,
-h2,
-h3,
-.title {
-  color: var(--ink);
-  font-family: var(--serif);
-  font-weight: 600;
-  letter-spacing: -0.01em;
+#quarto-content > main.content {
+  padding-top: clamp(1.6rem, 4vw, 3.5rem);
+  margin-top: 0;
+  overflow-wrap: anywhere;
 }
 
-h1,
-.title {
-  color: var(--navy-dark);
-  font-size: 2.3rem;
-  line-height: 1.15;
-}
-
-/* Quarto's Bootstrap gives every h2 its own rule and spacing; this replaces it. */
-h2 {
-  margin: 2.5rem 0 1.1rem;
+h1, h2, h3, .title {
   color: var(--navy);
-  padding-bottom: 0.35rem;
-  border-bottom: 1px solid var(--line);
-  /* short copper tick on the left of the rule */
-  background: linear-gradient(var(--copper), var(--copper)) left bottom / 2.5rem 2px no-repeat;
-  font-size: 1.495rem;
-  line-height: 1.3;
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -.025em;
+  text-wrap: balance;
 }
 
-h3 {
-  margin: 1.75rem 0 0.6rem;
-  font-size: 1.265rem;
+h1, .title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  line-height: 1.09;
+}
+
+#quarto-document-content h2 {
+  margin: 0;
+  padding: 0 0 .65rem;
+  border-bottom: 1px solid var(--navy);
+  font-size: clamp(1.7rem, 3vw, 2.15rem);
+  line-height: 1.18;
+}
+
+section.level2 {
+  margin-top: 2.6rem;
 }
 
 strong {
@@ -86,175 +103,331 @@ strong {
 }
 
 a {
-  color: var(--navy);
-  text-decoration-thickness: 1px;
-  text-decoration-color: rgba(23, 63, 103, 0.35);
-  text-underline-offset: 0.16em;
+  color: var(--link);
+  text-decoration: underline 1px #91a1ac;
+  text-underline-offset: .17em;
 }
 
-a:hover {
-  color: var(--navy-dark);
+a:hover, a:focus-visible {
+  color: var(--copper);
   text-decoration-color: currentColor;
 }
 
-a:focus-visible,
-button:focus-visible,
-.navbar-toggler:focus-visible {
-  border-radius: 2px;
-  outline: 2px solid rgba(23, 63, 103, 0.5);
-  outline-offset: 2px;
+a:focus-visible, button:focus-visible, .navbar-toggler:focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: 3px;
 }
 
 ::selection {
-  background: rgba(23, 63, 103, 0.16);
+  background: #dbe5ed;
 }
 
-/* Navbar */
+.publications #quarto-margin-sidebar {
+  display: none;
+}
 
-.navbar {
-  padding-block: 0.6rem;
+/* Navigation */
+#quarto-header > nav {
+  padding: .85rem 0;
   border-top: 3px solid var(--navy);
   border-bottom: 1px solid var(--line);
-  background: var(--paper) !important;
-  box-shadow: none;
+  background: var(--paper);
 }
 
-/* Quarto pads the nav by 1em on each side on top of the container gutter, which
-   pushed the brand and menu in from the page text. */
-#quarto-header > nav {
-  padding-inline: 0;
+.navbar-nav {
+  gap: clamp(1rem, 2.6vw, 2.35rem);
 }
 
-.navbar > .container-fluid {
-  box-sizing: border-box;
-  max-width: var(--page);
-  padding-inline: var(--gutter);
+.navbar .navbar-nav .nav-link {
+  position: relative;
+  padding: .6rem 0;
+  color: var(--navy);
+  font: 500 1.14rem/1.3 var(--serif);
 }
 
-.navbar-brand,
-.navbar-title {
-  color: var(--ink) !important;
-  font-family: var(--serif);
-  font-size: 1.288rem;
-  font-weight: 600;
-}
-
-/* The homepage already opens with the name as its heading. */
-body:has(.home-intro) .navbar-brand {
-  visibility: hidden;
-}
-
-.navbar .nav-link {
-  padding: 0.5rem 0.65rem !important;
-  color: var(--ink-soft) !important;
-  font-family: var(--serif);
-  font-size: 1.15rem;
-}
-
-.navbar .nav-link:hover,
-.navbar .nav-link.active {
-  color: var(--navy) !important;
-}
-
-.navbar .nav-link.active {
-  text-decoration: underline;
-  text-decoration-color: var(--navy);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.35em;
+.navbar .nav-link:hover, .navbar .nav-link.active,
+body:has(.back-link[href$="research.html"]) .navbar a[href$="research.html"],
+body:has(.back-link[href$="policy.html"]) .navbar a[href$="policy.html"] {
+  text-decoration: underline 2px var(--accent);
+  text-underline-offset: .45em;
 }
 
 .navbar-toggler {
   border: 0;
+  padding: .5rem 0 .5rem .65rem;
   box-shadow: none !important;
 }
 
-#quarto-search .aa-Autocomplete svg.aa-SubmitIcon {
-  color: var(--ink-soft);
+.navbar .navbar-toggler-icon {
+  width: 1.4rem;
+  height: 1.4rem;
+  background-image: linear-gradient(var(--navy), var(--navy));
+  background-size: 100% 1.5px;
+  position: relative;
 }
 
-/* Page title block */
+.navbar-toggler-icon::before, .navbar-toggler-icon::after {
+  content: "";
+  position: absolute;
+  inset: 20% 0 auto;
+  height: 1.5px;
+  background: var(--navy);
+}
+
+.navbar-toggler-icon::after {
+  top: 74%;
+}
+
+#quarto-search .aa-Autocomplete svg.aa-SubmitIcon {
+  color: var(--navy);
+  width: 1.17rem;
+  height: 1.17rem;
+}
+
+#quarto-header #quarto-search {
+  margin-left: 1.6rem;
+  padding-left: 1.2rem;
+  border-left: 1px solid var(--line);
+}
+
+/* Quarto search renders a separate detached overlay on small screens. */
+.aa-DetachedFormContainer .aa-Form:focus-within {
+  box-shadow: 0 0 0 1px var(--link);
+}
+
+.aa-DetachedOverlay .aa-Item .search-result-title-container {
+  flex-wrap: nowrap;
+}
+
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item,
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item :is(
+  .search-result-section, .search-result-title-container, .search-result-text-container,
+  .search-result-text, .search-match
+) {
+  background-color: var(--navy);
+}
+
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item mark.search-match {
+  background-color: var(--link);
+}
 
 #title-block-header {
-  margin: 0.5rem 0 1.5rem;
+  margin: 0 0 1.4rem;
 }
 
-#title-block-header .title {
-  margin-bottom: 0.4rem;
-}
-
-/* The description is metadata for search engines and social cards. */
 #title-block-header .description {
   display: none;
 }
 
-/* Quarto zeroes the top margin of a page's first h2, which jammed the
-   homepage's first list heading against the bio. Every section heading gets
-   the same space, except one sitting directly under a page title. */
-#quarto-document-content > section.level2 > h2:first-child {
-  margin-top: 2.5rem;
-}
-
-#quarto-document-content > #title-block-header + section.level2 > h2:first-child {
-  margin-top: 1.5rem;
-}
-
-/* Homepage */
-
-/* The homepage sets its name in its own h1 beside the photo. It also needs a
-   title in its front matter, or Quarto lifts that h1 out into a title block. */
-body:has(.home-intro) #title-block-header {
-  display: none;
-}
-
-.home-intro {
+/* Profile */
+.home main.content {
   display: grid;
-  grid-template-columns: 8.5rem minmax(0, 1fr);
-  align-items: center;
-  gap: 1.75rem;
-  margin: 0.5rem 0 1.75rem;
+  grid-template-columns: minmax(0, 1fr) 31%;
+  column-gap: 8%;
 }
 
-.home-photo,
-.home-photo img {
-  display: block;
+.home #title-block-header {
+  margin: 0 0 .7rem;
 }
 
-/* height:auto is needed because the width/height attributes on the img are
-   presentational hints; without it the image is stretched to 880px tall. */
-.home-photo img {
-  width: 100%;
-  height: auto;
+.home #title-block-header .title {
+  margin: 0;
+  font-size: clamp(3.2rem, 5.7vw, 4.65rem);
+  font-weight: 450;
+  letter-spacing: -.032em;
+  line-height: 1;
 }
 
 .home-photo {
-  border-bottom: 3px solid var(--copper);
+  position: relative;
+  grid-area: 1 / 2 / 5 / 3;
+  align-self: center;
 }
 
-.home-id h1 {
-  margin: 0 0 0.45rem;
+.home-photo::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -15% -65% -15% -52%;
+  background: url(images/atlas.svg) center / cover no-repeat;
+  mask-image: radial-gradient(ellipse closest-side, #000 56%, transparent);
+  opacity: .34;
 }
 
-.home-id p {
+.home-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 25% center;
+  filter: saturate(.68);
+}
+
+.home-id {
+  color: var(--ink);
+  font-size: 1.22rem;
+  line-height: 1.43;
+}
+
+.home-id p, .home-bio p:last-child {
   margin: 0;
 }
 
-.home-positions {
-  color: var(--ink-soft);
-  line-height: 1.5;
+.home-id a {
+  text-decoration: none;
+}
+
+.home-id a:hover, .home-links a:hover, .more-link:hover, .nav-footer a:hover {
+  text-decoration: underline;
+}
+
+.home-bio::before {
+  content: "";
+  display: block;
+  margin-block: 1.4rem 1.25rem;
+  width: 3.15rem;
+  border-top: 2px solid var(--accent);
+}
+
+.home-bio p {
+  margin-bottom: .85rem;
+  text-wrap: pretty;
 }
 
 .home-links {
-  margin-top: 0.6rem !important;
-  font-size: 1.092rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem clamp(1rem, 2.3vw, 2rem);
+  margin-top: 1.15rem;
 }
 
-.more-link {
-  display: inline-block;
-  margin-top: 1.5rem;
+.home-links a, .more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .48rem;
+  text-decoration: none;
+  font: 500 .9rem/1.5 var(--sans);
+  color: var(--navy);
+  padding-block: .4rem;
 }
 
-/* Publication lists: research, policy, and writing */
+.email-short {
+  display: none;
+}
 
+.home-links .bi {
+  font-size: 1.08rem;
+  line-height: 1;
+}
+
+.home section {
+  grid-column: 1 / -1;
+}
+
+.home #working-papers {
+  margin-top: 3.2rem;
+}
+
+/* Keep section links beside the heading, including when text is enlarged. */
+.home section:has(.more-link) {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+}
+
+.home section:has(.more-link) > p {
+  margin: 0;
+  padding: 0 0 .65rem 1rem;
+}
+
+.home section:has(.more-link) > div {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--navy);
+}
+
+#quarto-document-content section:has(.more-link) h2 {
+  border: 0;
+}
+
+.navbar a[href$=".pdf"]::after, .more-link::after, .pub-title::after {
+  font-family: bootstrap-icons;
+  font-weight: normal;
+  content: "\f138";
+}
+
+.navbar a[href$=".pdf"]::after {
+  content: "\f144";
+  font-size: .73em;
+  margin-left: .25em;
+}
+
+.more-link::after {
+  font-size: 1.12rem;
+  color: var(--copper);
+}
+
+/* Let Quarto build the section links from the headings on long pages. */
+.publications main.content {
+  --rail: 13.5rem;
+  --indent: calc(var(--rail) + 2.5rem);
+}
+
+.publications main > :is(#title-block-header, #TOC) {
+  width: var(--rail);
+  float: left;
+  clear: left;
+}
+
+.publications main > :is(section, p) {
+  margin-left: var(--indent);
+}
+
+.publications main > #TOC + section {
+  margin-top: 0;
+  padding-top: .75rem;
+}
+
+.publications main > #TOC + p {
+  padding-top: .65rem;
+}
+
+.publications #TOC {
+  display: block;
+  position: sticky;
+  top: 6rem;
+  padding: 0;
+  border: none;
+  font: .94rem/1.5 var(--sans);
+}
+
+#quarto-document-content #toc-title {
+  overflow: hidden;
+  height: 0;
+  width: 3rem;
+  margin-bottom: 1rem;
+  padding: 0;
+  border-color: var(--accent);
+  border-width: 2px;
+}
+
+.publications #TOC ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.publications #TOC a {
+  display: block;
+  padding-block: .45rem;
+  text-decoration: none;
+}
+
+.publications #TOC a:hover {
+  text-decoration: underline;
+}
+
+/* Research, policy and writing */
 .pubs ul {
   margin: 0;
   padding: 0;
@@ -262,244 +435,396 @@ body:has(.home-intro) #title-block-header {
 }
 
 .pubs li {
-  margin: 0 0 1.5rem;
+  padding-block: 1.45rem;
+}
+
+.pubs li + li {
+  border-top: 1px solid var(--line);
+}
+
+.pubs-compact li {
+  padding-block: 1.15rem;
 }
 
 .pubs li > p {
-  margin: 0.3rem 0 0;
-  color: var(--ink-soft);
-  font-size: 1.127rem;
+  margin: .55rem 0 0;
 }
 
 .pubs li > p:first-child {
   margin-top: 0;
-  color: var(--ink);
-  font-size: 1.15rem;
-}
-
-.pubs-compact li {
-  margin-bottom: 0.85rem;
 }
 
 .pub-title {
   display: block;
-  color: var(--ink);
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.pub-title:hover {
+  position: relative;
   color: var(--navy);
-  text-decoration: underline;
-}
-
-.pub-authors,
-.pub-meta {
-  display: block;
-  color: var(--ink-soft);
-  font-size: 1.092rem;
-}
-
-.pub-links {
-  font-size: 1.058rem;
-}
-
-.engagements p {
-  margin: 0 0 0.7rem;
-}
-
-/* Paper and brief detail pages */
-
-.quarto-title-meta-heading {
-  color: var(--ink-faint);
-  font-size: 0.977rem;
-}
-
-.quarto-title-meta-contents {
-  font-size: 1.092rem;
-}
-
-.back-link {
-  display: inline-block;
-  color: var(--ink-soft);
-  font-size: 1.058rem;
+  padding-right: 2.6rem;
+  font-size: 1.42rem;
+  font-weight: 530;
+  letter-spacing: -.012em;
+  line-height: 1.25;
   text-decoration: none;
+  text-wrap: pretty;
 }
 
-.back-link:hover {
-  color: var(--navy);
-  text-decoration: underline;
-}
-
-.detail-status {
-  margin: 0 0 1rem;
+.pub-title::after {
+  position: absolute;
+  right: .15rem;
+  top: .15rem;
+  font-size: 1.15rem;
   color: var(--copper);
-  font-size: 1.092rem;
+}
+
+.pub-title[rel~="external"]::after {
+  content: "\f144";
+}
+
+.pub-authors, .pub-meta, .pub-summary {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--soft);
+  margin-top: .24rem;
+  line-height: 1.4;
+}
+
+.pub-authors, .pub-meta {
   font-style: italic;
 }
 
-#quarto-document-content > .detail-status + section.level2 > h2:first-child {
-  margin-top: 1.25rem;
+.pub-links, .back-link, .draft-note {
+  font-size: 1.08rem;
 }
 
-.detail-actions {
-  margin: 1.5rem 0 0;
+.engagements, section.level2 > h2 + p {
+  margin-top: 1rem;
 }
 
-/* Pandoc wraps the links in a paragraph, so that is the flex container. */
+/* Detail pages */
+main.content:has(.back-link) {
+  max-width: 46rem;
+  display: flex;
+  flex-direction: column;
+}
+
+main > p:has(.back-link) {
+  order: -1;
+}
+
+#title-block-header.quarto-title-block.default .quarto-title-meta {
+  grid-template-columns: 1fr;
+}
+
+main:has(.back-link) .title {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+#title-block-header.quarto-title-block.default .quarto-title-meta-heading {
+  opacity: 1;
+  color: var(--soft);
+  font: .78rem var(--sans);
+  letter-spacing: .08em;
+}
+
+#title-block-header.quarto-title-block.default .quarto-title-meta-contents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .12rem 1.1rem;
+  font-size: 1.08rem;
+}
+
+.back-link, .draft-note {
+  color: var(--soft);
+}
+
+#quarto-document-content .detail-status {
+  color: var(--copper);
+  margin-bottom: 0;
+  font-style: italic;
+}
+
+#quarto-document-content .detail-status + section.level2 {
+  margin-top: 1.5rem;
+}
+
 .detail-actions p {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem 1.5rem;
+  gap: .4rem 1.5rem;
+  margin-block: 1.4rem;
 }
 
-/* Quarto renders these links as Bootstrap buttons; here they are plain links. */
 .detail-actions .btn {
   padding: 0;
   border: 0;
-  border-radius: 0;
   background: none;
-  color: var(--navy);
-  font-size: 1.15rem;
+  color: var(--link);
+  font: inherit;
   text-decoration: underline;
-  text-decoration-color: rgba(23, 63, 103, 0.35);
-  text-underline-offset: 0.16em;
 }
 
 .detail-actions .btn:hover {
-  background: none;
-  color: var(--navy-dark);
-  text-decoration-color: currentColor;
+  color: var(--copper);
 }
 
-.draft-note {
-  margin: 1.5rem 0 0;
-  color: var(--ink-faint);
-  font-size: 1.092rem;
+footer.footer {
+  margin-top: 3.5rem;
+  border-top: 2px solid var(--navy);
 }
 
-/* Footer */
-
-/* Quarto's own footer padding is set on footer.footer .nav-footer. */
 footer.footer .nav-footer {
-  min-height: auto;
-  margin-top: 4rem;
-  padding: 1.25rem var(--gutter) 1.75rem;
-  padding-inline: max(var(--gutter), calc((100% - var(--page)) / 2 + var(--gutter)));
-  border-top: 3px solid var(--navy) !important;
+  padding-block: 1.5rem;
+  border-top: 0 !important;
   background: var(--paper);
-  color: var(--ink-faint);
-  font-family: var(--serif);
-  font-size: 0.977rem;
+  color: var(--soft);
+  font-size: 1rem;
 }
 
-.nav-footer a {
-  color: var(--ink-soft);
-  text-decoration: none;
+.nav-footer .footer-items {
+  gap: 1rem;
+  flex-wrap: wrap;
 }
 
-.nav-footer a:hover {
+footer.footer .nav-footer a {
   color: var(--navy);
-  text-decoration: underline;
+}
+
+footer.footer .nav-footer a:hover {
+  color: var(--copper);
 }
 
 .nav-footer .nav-link {
   padding-inline: 0 !important;
-  white-space: nowrap;
 }
 
-.nav-footer .footer-items {
-  gap: 1.1rem;
+/* Smaller screens */
+@media (max-width: 1140px) {
+  .home main.content {
+    column-gap: 5%;
+  }
+
+  .email-full {
+    display: none;
+  }
+
+  .email-short {
+    display: inline;
+  }
+
+  .home-links {
+    column-gap: 1.25rem;
+  }
 }
 
-.quarto-back-to-top {
-  border: 1px solid var(--line);
-  background: var(--paper);
-  color: var(--navy);
-  font-size: 0.92rem;
-}
+@media (max-width: 920px) {
+  .publications main.content {
+    --rail: 100%;
+    --indent: 0px;
+  }
 
-/* Responsive */
+  .publications main > :is(#title-block-header, #TOC) {
+    float: none;
+    position: static;
+    margin-bottom: .85rem;
+  }
+
+  .publications #TOC ul {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.25rem;
+  }
+
+  .publications #TOC a {
+    padding-block: .25rem;
+    text-decoration: underline;
+  }
+
+  #quarto-document-content #toc-title {
+    margin-bottom: .5rem;
+  }
+
+  .home main.content {
+    grid-template-columns: minmax(0, 1fr) 24%;
+  }
+
+  .home-photo {
+    grid-row: 1 / 3;
+  }
+
+  .home #title-block-header {
+    align-self: end;
+  }
+
+  .home-bio, .home-links {
+    grid-column: 1 / -1;
+  }
+
+  .home-bio::before {
+    margin-top: 1.75rem;
+  }
+
+  .home #working-papers {
+    margin-top: 2rem;
+  }
+}
 
 @media (max-width: 767px) {
-  /* Quarto caps the brand at 100% - 115px and centres it, which clipped the
-     name to "Tim Dober…" on 320px phones. */
-  .navbar-brand-container {
-    flex: 1 1 auto;
-    max-width: none;
-    margin-inline: 0.25rem !important;
+  #quarto-header > nav {
+    padding-block: .5rem;
   }
 
-  .navbar-brand,
-  .navbar-title {
-    margin-right: 0;
-    font-size: 1.208rem;
-    white-space: nowrap;
+  #quarto-header #quarto-search {
+    order: 1;
+    border: 0;
+    margin-left: auto;
+    padding-left: 0;
   }
 
-  .navbar-collapse {
-    margin-top: 0.5rem;
+  #quarto-header .navbar-toggler {
+    order: 2;
+    margin: 0;
+  }
+
+  .navbar-nav {
+    margin-top: .5rem;
+    padding: .5rem 0;
     border-top: 1px solid var(--line);
+    gap: 0;
   }
 
   .navbar .nav-link {
-    padding: 0.5rem 0 !important;
+    padding-inline: .2rem;
+  }
+
+  body, .home-id {
+    font-size: 1.1rem;
+  }
+
+  .home #title-block-header .title {
+    font-size: 7vw;
+  }
+
+  .home-bio::before {
+    margin-block: 1.2rem;
+  }
+
+  section.level2 {
+    margin-top: 2rem;
+  }
+
+  .pub-title {
+    font-size: 1.26rem;
+    padding-right: 1.65rem;
+  }
+
+  .pub-title::after {
+    right: 0;
+    font-size: 1rem;
+  }
+
+  .pub-authors, .pub-meta, .pub-summary {
+    font-size: 1.04rem;
+  }
+
+  .pubs li {
+    padding-block: 1.05rem;
+  }
+
+  footer.footer .nav-footer {
+    align-items: center;
+    flex-direction: column-reverse;
+    gap: .6rem;
+  }
+
+  footer.footer .nav-footer-center {
+    min-height: 0;
+    margin: 0;
+  }
+
+  .nav-footer .footer-items {
+    justify-content: center;
+    gap: 0 .9rem;
   }
 }
 
-@media (max-width: 600px) {
-  :root {
-    --gutter: 1.25rem;
+@media (max-width: 560px) {
+  .home main.content {
+    grid-template-columns: minmax(0, 1fr) 29%;
   }
 
-  body {
-    font-size: 1.15rem;
+  .home-photo {
+    grid-row: 1;
   }
 
-  main.content {
-    padding-top: 1.5rem;
+  .home #title-block-header {
+    align-self: center;
+    margin: 0;
   }
 
-  h1,
-  .title {
-    font-size: 1.955rem;
+  .home #title-block-header .title {
+    font-size: 11vw;
   }
 
-  .home-intro {
-    grid-template-columns: 6rem minmax(0, 1fr);
-    align-items: start;
-    gap: 1.1rem;
+  .home-id {
+    grid-column: 1 / -1;
+    margin-top: 1.1rem;
+    line-height: 1.35;
+    text-wrap: pretty;
   }
 
-  .home-positions {
-    font-size: 1.058rem;
+  .home-id a {
+    display: block;
+  }
+
+  .home-id p + p {
+    margin-top: .45rem;
+  }
+
+  .home-links {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: .15rem 0;
+  }
+
+  .home-links a {
+    padding-block: .55rem;
+  }
+
+  .home section:has(.more-link) > p {
+    padding-left: .3rem;
+  }
+
+  .more-link {
+    font-size: .82rem;
+    gap: .3rem;
+  }
+
+  #quarto-document-content h2 {
+    font-size: clamp(1.4rem, 6.4vw, 1.7rem);
   }
 }
 
 @media print {
-  .navbar,
-  .nav-footer,
-  .quarto-back-to-top {
+  #quarto-header, .nav-footer, #TOC, .home-photo::before,
+  .pub-title::after, .more-link {
     display: none !important;
   }
 
   body {
-    background: #fff;
-    color: #000;
-    font-size: 10.5pt;
+    background: white;
+    color: black;
+    font-size: 11pt;
   }
 
-  main.content {
-    max-width: none;
+  #quarto-content > main.content {
+    width: 100%;
     padding: 0;
-  }
-
-  a {
-    color: #000;
-    text-decoration: none;
   }
 
   h2 {
     break-after: avoid;
+  }
+
+  .pubs li {
+    break-inside: avoid;
   }
 }

@@ -1,9 +1,10 @@
 ---
 title: "Estimating a Social Discount Rate for Myanmar"
-date: "2018-01-01"
 description: "IGC Brief."
 ---
 
 <a class="back-link" href="../policy.html">← All policy work</a>
 
 IGC Brief, 2018.
+
+[Enquire about this brief](mailto:t.dobermann@lse.ac.uk?subject=Estimating%20a%20Social%20Discount%20Rate%20for%20Myanmar)

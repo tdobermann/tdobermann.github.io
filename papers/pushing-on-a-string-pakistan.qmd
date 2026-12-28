@@ -16,7 +16,7 @@ toc: false
 
 <a class="back-link" href="../research.html">← All research</a>
 
-<p class="detail-status">Research project · Randomised experiments · Pakistan</p>
+<p class="detail-status">Working paper · Randomised experiments · Pakistan</p>
 
 ## Abstract
 
